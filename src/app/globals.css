@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  --color-body-bg: #11131a;
+  --color-footer-bg: #1a1b23;
+  --color-button: #005ac2;
+  --color-btn-text: #e1e2ec;
+  --color-heading: #e1e2ec;
+  --color-paragraph: #c2c6d6;
+  --color-light-blue: #adc6ff;
+}
+
+@theme inline {
+  --color-body-bg: var(--color-body-bg);
+  --color-footer-bg: var(--color-footer-bg);
+  --color-button: var(--color-button);
+  --color-btn-text: var(--color-btn-text);
+  --color-heading: var(--color-heading);
+  --color-paragraph: var(--color-paragraph);
+  --color-light-blue: var(--color-light-blue);
+
+  --font-inter: var(--font-inter);
+  --font-hanken: var(--font-hanken);
+  --font-jetbrains: var(--font-jetbrains);
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --background: var(--color-body-bg);
+    --foreground: var(--color-heading);
+  }
+} */
+
+body {
+  background: var(--color-body-bg);
+  color: var(--color-heading);
+  font-family: var(--font-inter);
+}
