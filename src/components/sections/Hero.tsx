@@ -1,8 +1,10 @@
+import { ArrowDown, ArrowRight } from "@deemlol/next-icons";
 import Image from "next/image";
+import Link from "next/link";
 
 const Hero = () => {
   return (
-    <section id="home" className="flex justify-between gap-4">
+    <section id="home" className="flex justify-between gap-4 py-10">
       <div className="w-full md:w-1/3">
         <Image
           src="/alvi.png"
@@ -16,16 +18,40 @@ const Hero = () => {
       </div>
 
       <div className="w-full md:w-2/3 flex flex-col justify-center">
-        <h4 className="text-[#ADC6FF] font-headline">HI! I AM</h4>
+        <h4 className="text-light-blue font-jetbrains font-medium text-xs">
+          HI! I AM
+        </h4>
 
-        <h1 className="text-4xl">Md Shahriar Hossain Alvi</h1>
-        <h3 className="text-xl">Full Stack Web Developer</h3>
+        <h1 className="text-heading font-extrabold text-6xl font-hanken">
+          Md Shahriar Hossain Alvi
+        </h1>
+        <h3 className="text-paragraph font-hanken font-semibold text-3xl">
+          Full Stack Web Developer
+        </h3>
 
-        <p>
+        <p className="text-paragraph font-inter text-lg mt-4">
           I can build Full-stack web apps using React.js, Tailwind CSS on the
           frontend, FastAPI, Express.js and PostgreSQL, MongoDB on the backend.
           I am currently finishing my CSE degree in Dhaka.
         </p>
+
+        <div className="mt-7 space-x-3">
+          <Link
+            href="/projects"
+            className="bg-button px-5 py-3 text-white hover:bg-blue-800 transition-colors duration-300 ease-in-out"
+          >
+            <span>View Projects</span>
+
+            <ArrowRight size={17} strokeWidth={2.5} className="inline" />
+          </Link>
+          <Link
+            href="#contact"
+            className="text-paragraph space-x-0.5 px-5 py-3 border border-[#424754] hover:border-white hover:text-white"
+          >
+            <span>Contact Me</span>
+            <ArrowDown size={17} strokeWidth={2.5} className="inline" />
+          </Link>
+        </div>
       </div>
     </section>
   );
