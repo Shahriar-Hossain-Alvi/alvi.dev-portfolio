@@ -12,9 +12,14 @@ const SkillCard = ({
       <h1 className="text-3xl text-center my-4">{skillSetName}</h1>
 
       <div className="flex gap-2 flex-wrap justify-center">
-        {skillData.map((item, index) => (
-          <div className="bg-skill-card w-56 p-2 rounded-sm flex items-center justify-start pr-5">
-            <div className="w-16">{item.icon}</div>
+        {skillData.map((item) => (
+          <div
+            key={item.name}
+            className="bg-skill-card w-56 p-2 rounded-sm flex items-center justify-start pr-5"
+          >
+            <div className="w-16">
+              <img src={item.icon} alt="Skill Icon" />
+            </div>
             <h4 className="font-jetbrains font-medium text-lg ml-2">
               {item.name}
             </h4>

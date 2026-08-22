@@ -4,7 +4,7 @@ import navLink from "@/src/types/navLink";
 
 const NAV_ITEMS: navLink[] = [
   { id: "home", label: "Home" },
-  { id: "about", label: "About" },
+  { id: "skills", label: "Skills" },
   { id: "featured", label: "Featured" },
   { id: "contact", label: "Contact" },
 ];

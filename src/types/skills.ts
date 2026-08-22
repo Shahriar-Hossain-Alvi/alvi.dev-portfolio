@@ -1,6 +1,6 @@
 interface SkillItem {
    name: string;
-   icon: React.ReactNode;
+   icon: string;
 }
 
 export default SkillItem;

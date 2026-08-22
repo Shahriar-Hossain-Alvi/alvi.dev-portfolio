@@ -9,6 +9,11 @@ export default async function page() {
   //   return <ProjectGrid projects={projects} />
   // }
 
+  //   async function getProjects() {
+  //   const res = await fetch('https://your-express-api.com/api/projects', { next: { revalidate: 3600 } })
+  //   return res.json()
+  // }
+
   return (
     <div>
       <h1>All Projects</h1>
