@@ -37,6 +37,14 @@ export default function RootLayout({
       lang="en"
       className={`${hankenGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
+      <head>
+        <link
+          rel="stylesheet"
+          type="text/css"
+          href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+        />
+      </head>
+
       <body className="bg-[#11121B] px-5">
         <Navbar />
         <main className="pt-16">{children}</main>

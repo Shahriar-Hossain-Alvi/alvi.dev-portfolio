@@ -1,3 +1,9 @@
-export default async function Header({ title }: { title: string }) {
-  return <div>{title}</div>;
-}
+const Header = ({ title }: { title: string }) => {
+  return (
+    <h1 className="font-hanken font-bold text-5xl text-heading text-center py-2">
+      {title}
+    </h1>
+  );
+};
+
+export default Header;

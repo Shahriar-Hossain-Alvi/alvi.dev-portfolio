@@ -8,6 +8,7 @@
   --color-heading: #e1e2ec;
   --color-paragraph: #c2c6d6;
   --color-light-blue: #adc6ff;
+  --color-skill-card: #272a31;
 }
 
 @theme inline {
@@ -18,6 +19,7 @@
   --color-heading: var(--color-heading);
   --color-paragraph: var(--color-paragraph);
   --color-light-blue: var(--color-light-blue);
+  --color-skill-card: var(--color-skill-card);
 
   --font-inter: var(--font-inter);
   --font-hanken: var(--font-hanken);

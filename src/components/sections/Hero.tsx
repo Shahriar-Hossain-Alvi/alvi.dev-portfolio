@@ -35,6 +35,8 @@ const Hero = () => {
           I am currently finishing my CSE degree in Dhaka.
         </p>
 
+        <h4 className="mt-4 text-paragraph font-medium">Location: Dhaka</h4>
+
         <div className="mt-7 space-x-3">
           <Link
             href="/projects"

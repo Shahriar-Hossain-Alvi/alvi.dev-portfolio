@@ -1,13 +1,14 @@
-import About from "@/src/components/sections/About";
 import Featured from "@/src/components/sections/Featured";
 import Contact from "@/src/components/sections/Contact";
 import Hero from "@/src/components/sections/Hero";
+import Skills from "@/src/components/sections/Skills";
 
 export default function Home() {
   return (
     <section>
       <Hero />
-      <About />
+      <hr className="h-px text-[#424754]" />
+      <Skills />
       <Featured />
       <Contact />
     </section>
