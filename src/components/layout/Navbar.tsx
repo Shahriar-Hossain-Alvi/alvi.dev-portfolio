@@ -1,16 +1,19 @@
 "use client";
 import { useActiveSection } from "@/src/hooks/useActiveSection";
 import navLink from "@/src/types/navLink";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 const NAV_ITEMS: navLink[] = [
-  { id: "home", label: "Home" },
-  { id: "skills", label: "Skills" },
-  { id: "featured", label: "Featured" },
-  { id: "contact", label: "Contact" },
+  { id: "home", label: "Home", href: "/" },
+  { id: "skills", label: "Skills", href: "/#skills" },
+  { id: "featured", label: "Featured", href: "/#featured" },
+  { id: "contact", label: "Contact", href: "/#contact" },
 ];
 
 export default function Navbar() {
-  const activeId = useActiveSection(NAV_ITEMS.map((item) => item.id));
+  const pathname = usePathname();
+  const activeId = useActiveSection(["home", "skills", "featured", "contact"]);
 
   return (
     <nav className="flex justify-between items-center h-16 font-inter fixed top-0 left-0 right-0 z-10 bg-[#0f172a] px-5">
@@ -22,19 +25,25 @@ export default function Navbar() {
 
       <div>
         <ul className="flex space-x-3">
-          {NAV_ITEMS.map((item) => (
-            <li key={item.id} className="group">
-              <a
-                href={`#${item.id}`}
-                className={`${activeId === item.id ? "text-light-blue underline underline-offset-3" : "text-paragraph"} relative`}
-              >
-                {item.label}
+          {NAV_ITEMS.map((item) => {
+            const isActive =
+              item.id === "projects"
+                ? pathname === "projects"
+                : pathname === "/" && activeId === item.id;
+            return (
+              <li key={item.id} className="group">
+                <Link
+                  href={item.href}
+                  className={`${isActive ? "text-light-blue underline underline-offset-3" : "text-paragraph"} relative`}
+                >
+                  {item.label}
 
-                {/* underline */}
-                <span className="absolute bottom-0 left-0 w-full h-px scale-x-0 bg-light-blue transition-transform duration-300 ease-in-out origin-right group-hover:scale-x-100 group-hover:origin-left"></span>
-              </a>
-            </li>
-          ))}
+                  {/* underline */}
+                  <span className="absolute bottom-0 left-0 w-full h-px scale-x-0 bg-light-blue transition-transform duration-300 ease-in-out origin-right group-hover:scale-x-100 group-hover:origin-left"></span>
+                </Link>
+              </li>
+            );
+          })}
         </ul>
       </div>
     </nav>
