@@ -11,6 +11,7 @@ export default function Home() {
       <Skills />
       <hr className="h-px text-[#424754]" />
       <Featured />
+      <hr className="h-px text-[#424754]" />
       <Contact />
     </section>
   );

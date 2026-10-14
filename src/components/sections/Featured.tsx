@@ -1,5 +1,5 @@
-import FeaturedCards from "@/src/components/ui/Featured/FeaturedCards";
 import Header from "@/src/components/ui/Header";
+import ProjectCards from "@/src/components/ui/ProjectCards";
 
 async function getProjects() {
   const res = await fetch(
@@ -15,9 +15,9 @@ const Featured = async () => {
   const projects = await getProjects();
 
   return (
-    <section className="py-10">
+    <section id="featured" className="py-10">
       <Header title="Featured Projects" />
-      <FeaturedCards projects={projects} />
+      <ProjectCards projects={projects} />
     </section>
   );
 };

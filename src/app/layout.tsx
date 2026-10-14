@@ -45,9 +45,9 @@ export default function RootLayout({
         />
       </head>
 
-      <body className="bg-[#11121B] px-5">
+      <body className="bg-[#11121B]">
         <Navbar />
-        <main className="pt-16">{children}</main>
+        <main className="pt-16 mx-auto max-w-screen-2xl px-5">{children}</main>
         <Footer />
       </body>
     </html>

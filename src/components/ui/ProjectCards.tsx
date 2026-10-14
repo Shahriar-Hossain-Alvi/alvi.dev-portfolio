@@ -3,7 +3,7 @@ import Project from "@/src/types/projectData";
 import Image from "next/image";
 import Link from "next/link";
 
-const FeaturedCards = ({ projects }: { projects: Project[] }) => {
+const ProjectCards = ({ projects }: { projects: Project[] }) => {
   return (
     <div className="grid gap-2 sm:gap-3 md:gap-5 sm:grid-cols-2 md:grid-cols-3">
       {projects.map((projects, index) => (
@@ -79,4 +79,4 @@ const FeaturedCards = ({ projects }: { projects: Project[] }) => {
   );
 };
 
-export default FeaturedCards;
+export default ProjectCards;
