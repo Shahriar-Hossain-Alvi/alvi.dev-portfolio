@@ -1,7 +1,7 @@
 // app/projects/page.tsx (Server Component, no 'use client')
-async function getProjects() {
+async function getAllProjects() {
   const res = await fetch(
-    "https://md-shahriar-hossain-alvi-server.vercel.app/projects",
+    "https://md-shahriar-hossain-alvi-server.vercel.app/allProjects",
     {
       next: { revalidate: 3600 },
     },
@@ -10,7 +10,7 @@ async function getProjects() {
 }
 
 export default async function ProjectsPage() {
-  const projects = await getProjects();
+  const projects = await getAllProjects();
   console.log(projects);
   // return <ProjectGrid projects={projects} />;
 

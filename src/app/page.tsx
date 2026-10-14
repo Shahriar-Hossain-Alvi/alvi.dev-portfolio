@@ -9,6 +9,7 @@ export default function Home() {
       <Hero />
       <hr className="h-px text-[#424754]" />
       <Skills />
+      <hr className="h-px text-[#424754]" />
       <Featured />
       <Contact />
     </section>

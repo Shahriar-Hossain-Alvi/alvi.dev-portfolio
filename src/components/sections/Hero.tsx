@@ -4,7 +4,10 @@ import Link from "next/link";
 
 const Hero = () => {
   return (
-    <section id="home" className="flex justify-between gap-4 py-10">
+    <section
+      id="home"
+      className="flex flex-col md:flex-row md:justify-between gap-4 py-10"
+    >
       <div className="w-full md:w-1/3">
         <Image
           src="/alvi.png"
@@ -22,14 +25,14 @@ const Hero = () => {
           HI! I AM
         </h4>
 
-        <h1 className="text-heading font-extrabold text-6xl font-hanken">
+        <h1 className="text-heading font-extrabold text-3xl mb-2 sm:mb-0 sm:text-4xl md:text-6xl font-hanken">
           Md Shahriar Hossain Alvi
         </h1>
-        <h3 className="text-paragraph font-hanken font-semibold text-3xl">
+        <h3 className="text-paragraph font-hanken font-semibold text-xl sm:text-xl md:text-3xl">
           Full Stack Web Developer
         </h3>
 
-        <p className="text-paragraph font-inter text-lg mt-4">
+        <p className="text-paragraph text-base text-balance font-inter sm:text-lg mt-4">
           I can build Full-stack web apps using React.js, Tailwind CSS on the
           frontend, FastAPI, Express.js and PostgreSQL, MongoDB on the backend.
           I am currently finishing my CSE degree in Dhaka.
@@ -37,7 +40,7 @@ const Hero = () => {
 
         <h4 className="mt-4 text-paragraph font-medium">Location: Dhaka</h4>
 
-        <div className="mt-7 space-x-3">
+        <div className="mt-7 flex flex-col md:flex-row gap-3">
           <Link
             href="/projects"
             className="bg-button px-5 py-3 text-white hover:bg-blue-800 transition-colors duration-300 ease-in-out"
