@@ -44,7 +44,7 @@ const Hero = () => {
           <Link
             href="https://drive.google.com/file/d/1_iPHkToNzx47hAFydLOmrP2u7Kn5j11j/view?usp=sharing"
             target="_blank"
-            className="bg-button px-5 py-3 text-white hover:bg-blue-800 transition-colors duration-300 ease-in-out"
+            className="bg-button text-center px-5 py-3 text-white hover:bg-blue-800 transition-colors duration-300 ease-in-out"
           >
             <span>Resume</span>
 
@@ -52,7 +52,7 @@ const Hero = () => {
           </Link>
           <Link
             href="#contact"
-            className="text-paragraph space-x-0.5 px-5 py-3 border border-[#424754] hover:border-white hover:text-white"
+            className="text-paragraph text-center space-x-0.5 px-5 py-3 border border-[#424754] hover:border-white hover:text-white"
           >
             <span>Contact Me</span>
             <ArrowDown size={17} strokeWidth={2.5} className="inline" />

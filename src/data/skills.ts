@@ -39,6 +39,7 @@ export const backendSkillList: SkillItem[] = [
       icon:
          "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg"
       ,
+      invertOnDark: true
    },
    {
       name: "MongoDB",
@@ -69,6 +70,7 @@ export const backendSkillList: SkillItem[] = [
       icon:
          "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlalchemy/sqlalchemy-original.svg"
       ,
+      invertOnDark: true
    },
 ];
 
@@ -84,6 +86,7 @@ export const toolSkillList: SkillItem[] = [
       icon:
          "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
       ,
+      invertOnDark: true
    },
    {
       name: "Docker",
@@ -135,5 +138,6 @@ export const currentlyLearningSkillList: SkillItem[] = [
       icon:
          "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg"
       ,
+      invertOnDark: true
    },
 ];

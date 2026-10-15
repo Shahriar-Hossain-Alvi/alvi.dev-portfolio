@@ -13,7 +13,7 @@ const Skills = () => {
     <section id="skills" className="py-10">
       <Header title="Skills" />
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+      <div className="grid md:grid-cols-3 gap-4 mt-5">
         {/* Frontend */}
         <SkillCards skillSetName="Frontend" skillData={frontendSkillList} />
 
@@ -22,14 +22,14 @@ const Skills = () => {
 
         {/* Tools */}
         <SkillCards skillSetName="Tools" skillData={toolSkillList} />
-      </div>
 
-      {/* currently learning */}
-      <div>
-        <SkillCards
-          skillSetName="Currently Learning"
-          skillData={currentlyLearningSkillList}
-        />
+        {/* currently learning */}
+        <div className="md:col-span-3">
+          <SkillCards
+            skillSetName="Currently Learning"
+            skillData={currentlyLearningSkillList}
+          />
+        </div>
       </div>
     </section>
   );
