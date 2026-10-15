@@ -96,7 +96,10 @@ const Contact = () => {
                 <LinkedIn size={24} color="#FFFFFF" strokeWidth={1.5} />
               </SocialLink>
 
-              <SocialLink href="/resume.pdf" label="Resume">
+              <SocialLink
+                href="https://drive.google.com/file/d/1_iPHkToNzx47hAFydLOmrP2u7Kn5j11j/view?usp=sharing"
+                label="Resume"
+              >
                 <svg
                   viewBox="0 0 24 24"
                   className="h-6 w-6"

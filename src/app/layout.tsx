@@ -36,6 +36,7 @@ export default function RootLayout({
     <html
       lang="en"
       className={`${hankenGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable} h-full antialiased scroll-smooth`}
+      data-scroll-behavior="smooth"
     >
       <head>
         <link

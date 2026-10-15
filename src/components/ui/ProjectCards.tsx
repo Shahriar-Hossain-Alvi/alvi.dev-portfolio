@@ -86,10 +86,11 @@ const ProjectCards = ({ projects }: { projects: Project[] }) => {
           className="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-footer-bg transition duration-300 hover:-translate-y-1 hover:border-light-blue/40 hover:shadow-[0_8px_30px_rgba(173,198,255,0.08)]"
         >
           <Image
-            src={project.home_page_image}
+            src={project?.home_page_image}
             sizes="(max-width: 768px) 100vw, 33vw"
             width={700}
             height={500}
+            loading="lazy"
             alt={`${project.projectName} homepage screenshot`}
             className="h-56 w-full object-cover object-top transition-all duration-1000 ease-in-out group-hover:object-bottom"
           />
