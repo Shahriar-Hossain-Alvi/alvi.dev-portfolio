@@ -19,7 +19,7 @@ export default function Navbar() {
     <nav className="fixed top-0 left-0 right-0 z-10 bg-[#0f172a] px-5">
       <div className="h-16 font-inter flex justify-between items-center mx-auto max-w-screen-2xl">
         <div>
-          <a href="/" className="text-3xl font-bold font-hanken">
+          <a href="/" className="text-xl sm:text-3xl font-bold font-hanken">
             ALVI.DEV
           </a>
         </div>

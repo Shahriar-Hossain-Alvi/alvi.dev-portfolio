@@ -42,10 +42,11 @@ const Hero = () => {
 
         <div className="mt-7 flex flex-col md:flex-row gap-3">
           <Link
-            href="/projects"
+            href="https://drive.google.com/file/d/1_iPHkToNzx47hAFydLOmrP2u7Kn5j11j/view?usp=sharing"
+            target="_blank"
             className="bg-button px-5 py-3 text-white hover:bg-blue-800 transition-colors duration-300 ease-in-out"
           >
-            <span>View Projects</span>
+            <span>Resume</span>
 
             <ArrowRight size={17} strokeWidth={2.5} className="inline" />
           </Link>

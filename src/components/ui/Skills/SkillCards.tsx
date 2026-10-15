@@ -1,6 +1,6 @@
 import SkillItem from "@/src/types/skills";
 
-const SkillCard = ({
+const SkillCards = ({
   skillSetName,
   skillData,
 }: {
@@ -15,7 +15,7 @@ const SkillCard = ({
         {skillData.map((item) => (
           <div
             key={item.name}
-            className="bg-skill-card w-56 p-2 rounded-sm flex items-center justify-start pr-5"
+            className="bg-skill-card w-44 sm:w-56 p-2 rounded-sm flex items-center justify-start pr-5 hover:scale-110 transition-all duration-75 ease-in-out hover:border hover:border-light-blue/50"
           >
             <div className="w-16">
               <img src={item.icon} alt="Skill Icon" />
@@ -30,4 +30,4 @@ const SkillCard = ({
   );
 };
 
-export default SkillCard;
+export default SkillCards;

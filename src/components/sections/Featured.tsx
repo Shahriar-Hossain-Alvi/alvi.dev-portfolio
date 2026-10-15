@@ -1,5 +1,7 @@
 import Header from "@/src/components/ui/Header";
 import ProjectCards from "@/src/components/ui/ProjectCards";
+import { ArrowRight } from "@deemlol/next-icons";
+import Link from "next/link";
 
 async function getProjects() {
   const res = await fetch(
@@ -18,6 +20,17 @@ const Featured = async () => {
     <section id="featured" className="py-10">
       <Header title="Featured Projects" />
       <ProjectCards projects={projects} />
+
+      <div className="mx-auto text-center mt-10">
+        <Link
+          href="/projects"
+          className="bg-button rounded-lg px-10 py-3 text-white hover:bg-blue-800 transition-colors duration-300 ease-in-out"
+        >
+          <span>All Projects</span>
+
+          <ArrowRight size={17} strokeWidth={2.5} className="inline" />
+        </Link>
+      </div>
     </section>
   );
 };

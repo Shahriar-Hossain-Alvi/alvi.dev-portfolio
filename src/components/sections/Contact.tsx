@@ -1,4 +1,5 @@
 import CopyEmailButton from "@/src/components/ui/CopyEmailButton";
+import { GitHub, LinkedIn } from "@deemlol/next-icons";
 
 const EMAIL = "shahriarhossainalvi@gmail.com";
 
@@ -83,14 +84,16 @@ const Contact = () => {
                 href="https://github.com/Shahriar-Hossain-Alvi"
                 label="GitHub"
               >
-                <i className="devicon-github-original text-2xl" />
+                {/* <i className="devicon-github-original text-2xl" /> */}
+                <GitHub size={24} color="#FFFFFF" strokeWidth={1.5} />
               </SocialLink>
 
               <SocialLink
                 href="https://www.linkedin.com/in/md-shahriar-hossain-alvi"
                 label="LinkedIn"
               >
-                <i className="devicon-linkedin-plain text-2xl" />
+                {/* <i className="devicon-linkedin-plain text-2xl" /> */}
+                <LinkedIn size={24} color="#FFFFFF" strokeWidth={1.5} />
               </SocialLink>
 
               <SocialLink href="/resume.pdf" label="Resume">

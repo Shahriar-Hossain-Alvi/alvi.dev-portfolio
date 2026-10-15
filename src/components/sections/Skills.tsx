@@ -1,5 +1,5 @@
 import Header from "@/src/components/ui/Header";
-import SkillCard from "@/src/components/ui/Skills/SkillCard";
+import SkillCards from "@/src/components/ui/Skills/SkillCards";
 import {
   backendSkillList,
   currentlyLearningSkillList,
@@ -15,18 +15,18 @@ const Skills = () => {
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
         {/* Frontend */}
-        <SkillCard skillSetName="Frontend" skillData={frontendSkillList} />
+        <SkillCards skillSetName="Frontend" skillData={frontendSkillList} />
 
         {/* Backend */}
-        <SkillCard skillSetName="Backend" skillData={backendSkillList} />
+        <SkillCards skillSetName="Backend" skillData={backendSkillList} />
 
         {/* Tools */}
-        <SkillCard skillSetName="Tools" skillData={toolSkillList} />
+        <SkillCards skillSetName="Tools" skillData={toolSkillList} />
       </div>
 
       {/* currently learning */}
       <div>
-        <SkillCard
+        <SkillCards
           skillSetName="Currently Learning"
           skillData={currentlyLearningSkillList}
         />
