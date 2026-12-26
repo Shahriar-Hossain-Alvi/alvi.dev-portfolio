@@ -110,12 +110,41 @@ export const projectNotes: Record<
       "An approximate cost range on each provider profile, based on what seekers report paying.",
     ],
   },
-  EduTrack: {
+  "EduTrack": {
     challenges: [
-      "Tracing a slow first request to a NeonDB cold start rather than a pooling problem.",
-    ],
-    future: [],
+      "Controlling what admins, teachers and students can each see and do.",
+      "Evolving the database schema safely through many Alembic migrations.",
+      "Recording user actions in audit logs while masking sensitive data.",
+      "Tracing a slow first request to a NeonDB cold start rather than a pooling problem."
+],
+    future: [
+      "Add automated tests for login, permissions and marks.",
+      "Share WebSocket notifications between server workers, for example with Redis pub/sub.",
+      "Load pages lazily to shrink the first download."
+],
   },
-  "Trip Tailor BD": { challenges: [], future: [] },
-  EduVerse: { challenges: [], future: [] },
+  "Trip Tailor BD": {
+    challenges: [
+      "Building separate dashboards for tourists, tour guides and admins.",
+      "Connecting Firebase sign-in with JWT-protected API requests.",
+      "Handling card payments with Stripe and linking them to bookings."
+],
+    future: [
+      "Strengthen server-side authentication and role checks.",
+      "Calculate and verify payment amounts on the server.",
+      "Validate input and split the single server file into modules."
+],
+  },
+  "EduVerse": {
+    challenges: [
+      "Modelling linked data: courses, faculty, enrolments, classes, attendance and grades.",
+      "Giving admins, faculty and students different permissions.",
+      "Keeping a large Express API organised by feature."
+],
+    future: [
+      "Apply consistent permission checks to every route.",
+      "Restrict CORS to the deployed frontend.",
+      "Add request validation and automated tests."
+],
+  },
 };
