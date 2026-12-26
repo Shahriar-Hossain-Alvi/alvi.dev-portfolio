@@ -8,19 +8,19 @@ const Hero = () => {
       id="home"
       className="flex flex-col md:flex-row md:justify-between gap-4 py-10"
     >
-      <div className="w-full md:w-1/3">
+      <div className="mx-auto w-full max-w-sm md:mx-0 md:w-2/5 md:max-w-md md:self-end">
         <Image
-          src="/alvi.png"
-          sizes="(max-width: 768px) 100vw, 33vw"
-          width={500}
-          height={700}
-          className="w-full h-auto object-cover"
-          alt="Picture of Alvi"
+          src="/alvi-suit.png"
+          sizes="(max-width: 768px) 384px, 448px"
+          width={765}
+          height={1024}
+          className="h-auto w-full mask-[linear-gradient(to_bottom,black_70%,transparent)]"
+          alt="Md Shahriar Hossain Alvi"
           priority
         />
       </div>
 
-      <div className="w-full md:w-2/3 flex flex-col justify-center">
+      <div className="w-full md:w-3/5 flex flex-col justify-center">
         <h4 className="text-light-blue font-jetbrains font-medium text-xs">
           HI! I AM
         </h4>
