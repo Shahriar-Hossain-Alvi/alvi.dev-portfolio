@@ -1,3 +1,4 @@
+import Carousel from "@/src/components/ui/Carousel";
 import Header from "@/src/components/ui/Header";
 import { about, debugLog, education, stories, videoUrl } from "@/src/data/content";
 
@@ -28,13 +29,15 @@ export const DebugLog = () => (
   <section id="debug-log" className={section}>
     <Header title="Debug Log" />
     <p className="text-center text-paragraph">Things that broke, and what was really wrong.</p>
-    <div className="mx-auto mt-5 max-w-3xl space-y-4 font-jetbrains text-sm">
+    <div className="font-jetbrains text-sm">
+      <Carousel>
       {debugLog.map((d) => (
         <div key={d.problem} className={card}>
           <p className="text-red-300">Problem: {d.problem}</p>
           <p className="mt-2 text-green-300">Cause: {d.cause}</p>
         </div>
       ))}
+      </Carousel>
     </div>
   </section>
 );
@@ -45,7 +48,7 @@ export const Blog = () => {
   return (
     <section id="blog" className={section}>
       <Header title="Blog" />
-      <div className="mt-5 grid items-start gap-6 md:grid-cols-2">
+      <Carousel>
         {list.map((s) => (
           <article key={s.title} className={card}>
             <h3 className="font-hanken text-2xl font-bold">{s.title}</h3>
@@ -60,7 +63,7 @@ export const Blog = () => {
             </details>
           </article>
         ))}
-      </div>
+      </Carousel>
     </section>
   );
 };

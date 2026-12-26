@@ -3,7 +3,11 @@ import path from "path";
 
 // Reads public/projects/<project-name-as-slug>/, sorted by file name
 export function getScreenshots(projectName: string): string[] {
-  const slug = projectName.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+  const slug = projectName
+    .toLowerCase()
+    .replace(/['’]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
   const dir = path.join(process.cwd(), "public", "projects", slug);
   if (!existsSync(dir)) return [];
   return readdirSync(dir)
