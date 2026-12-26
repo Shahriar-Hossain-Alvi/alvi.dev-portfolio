@@ -48,7 +48,7 @@ export const backendSkillList: SkillItem[] = [
       ,
    },
    {
-      name: "PostgeSAL",
+      name: "PostgreSQL",
       icon:
          "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"
       ,

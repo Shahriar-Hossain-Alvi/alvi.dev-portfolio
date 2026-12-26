@@ -114,6 +114,9 @@ const ProjectCards = ({ projects }: { projects: Project[] }) => {
             </ul>
 
             <div className="mt-auto flex flex-wrap gap-2 border-t border-white/10 pt-5">
+              <Link href={`/projects/${project._id}`} className={ghostBtn}>
+                View Details
+              </Link>
               {project.liveLink?.map((link, index) => (
                 <Link
                   href={link}

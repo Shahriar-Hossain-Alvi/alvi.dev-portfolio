@@ -1,4 +1,5 @@
 import CopyEmailButton from "@/src/components/ui/CopyEmailButton";
+import { phone } from "@/src/data/content";
 import { GitHub, LinkedIn } from "@deemlol/next-icons";
 
 const EMAIL = "shahriarhossainalvi@gmail.com";
@@ -65,12 +66,18 @@ const Contact = () => {
                 Email
               </p>
               <div className="flex items-center justify-between gap-3">
-                <span className="break-all font-jetbrains text-heading">
+                <a href={`mailto:${EMAIL}`} className="break-all font-jetbrains text-heading">
                   {EMAIL}
-                </span>
+                </a>
                 <CopyEmailButton email={EMAIL} />
               </div>
             </div>
+
+            {phone && (
+              <a href={`tel:${phone}`} className="block text-heading">
+                Phone: {phone}
+              </a>
+            )}
 
             <div>
               <p className="mb-2 font-jetbrains text-xs uppercase tracking-widest text-paragraph">
